@@ -1,1 +1,0 @@
-# 1、CTNetwork 是对AFNetworking3.0进行的第二次封装，使用自己业务的网络请求。
